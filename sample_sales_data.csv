@@ -1,0 +1,101 @@
+Order Date,Region,Segment,Category,Sub-Category,Product Name,Customer ID,Customer Name,Sales,Profit,Quantity,Discount
+2026-01-03,East,Enterprise,Software,CRM,CRM Pro Annual,C001,Alpha Manufacturing,8200,2214,2,0.08
+2026-01-04,North,SMB,Hardware,Laptop,ThinkPro Laptop,C002,Blue River Retail,5400,432,3,0.18
+2026-01-05,South,Mid-Market,Services,Implementation,Onboarding Package,C003,Cedar Health,3600,1260,1,0.05
+2026-01-06,West,Enterprise,Software,Analytics,Insight Suite,C004,Delta Logistics,7600,1824,2,0.10
+2026-01-07,East,SMB,Office Supplies,Paper,Premium Paper Set,C005,Echo Studio,980,206,10,0.02
+2026-01-09,North,Enterprise,Hardware,Server,Edge Server Node,C006,Fusion Energy,12800,1280,2,0.20
+2026-01-11,South,SMB,Software,Collaboration,Team Hub,C007,Green Foods,2400,528,4,0.12
+2026-01-12,West,Mid-Market,Services,Support,Priority Support,C008,Horizon Media,4100,1476,1,0.04
+2026-01-14,East,Enterprise,Hardware,Printer,Office Printer Fleet,C009,IronWorks Group,6800,-340,5,0.30
+2026-01-15,North,SMB,Office Supplies,Binders,Binder Kit,C010,Juniper School,720,86,12,0.10
+2026-01-17,South,Enterprise,Software,CRM,CRM Pro Annual,C011,Keystone Finance,9200,2392,2,0.09
+2026-01-19,West,SMB,Hardware,Tablet,Field Tablet,C012,Lumen Services,3100,155,5,0.24
+2026-01-20,East,Mid-Market,Services,Training,Admin Training,C013,Metro Apparel,2800,980,1,0.00
+2026-01-22,North,Enterprise,Software,Analytics,Insight Suite,C014,Nova Telecom,10400,2704,3,0.06
+2026-01-24,South,SMB,Office Supplies,Storage,Storage Box,C015,Oak Bistro,860,112,8,0.08
+2026-01-26,West,Enterprise,Hardware,Server,Edge Server Node,C016,Pioneer Auto,11800,-590,2,0.35
+2026-01-27,East,SMB,Software,Collaboration,Team Hub,C017,Quartz Agency,2100,399,3,0.15
+2026-01-28,North,Mid-Market,Services,Implementation,Onboarding Package,C018,Riverfront Pharma,3900,1326,1,0.05
+2026-01-30,South,Enterprise,Hardware,Laptop,ThinkPro Laptop,C019,Summit Robotics,7200,720,4,0.18
+2026-01-31,West,SMB,Office Supplies,Paper,Premium Paper Set,C020,Tango Fitness,640,141,8,0.02
+2026-02-02,East,Enterprise,Software,Analytics,Insight Suite,C001,Alpha Manufacturing,9800,2744,3,0.07
+2026-02-03,North,SMB,Services,Support,Priority Support,C002,Blue River Retail,2600,858,1,0.06
+2026-02-05,South,Mid-Market,Hardware,Printer,Office Printer Fleet,C003,Cedar Health,5200,-208,4,0.28
+2026-02-06,West,Enterprise,Software,CRM,CRM Pro Annual,C004,Delta Logistics,8700,2262,2,0.08
+2026-02-08,East,SMB,Office Supplies,Binders,Binder Kit,C005,Echo Studio,840,101,14,0.10
+2026-02-09,North,Enterprise,Hardware,Server,Edge Server Node,C006,Fusion Energy,13200,1584,2,0.18
+2026-02-11,South,SMB,Software,Collaboration,Team Hub,C007,Green Foods,2700,594,4,0.10
+2026-02-12,West,Mid-Market,Services,Training,Admin Training,C008,Horizon Media,3200,1120,1,0.00
+2026-02-14,East,Enterprise,Hardware,Laptop,ThinkPro Laptop,C009,IronWorks Group,6900,345,4,0.22
+2026-02-15,North,SMB,Office Supplies,Storage,Storage Box,C010,Juniper School,930,121,9,0.07
+2026-02-17,South,Enterprise,Software,CRM,CRM Pro Annual,C011,Keystone Finance,9600,2496,2,0.09
+2026-02-18,West,SMB,Hardware,Tablet,Field Tablet,C012,Lumen Services,3400,-102,5,0.30
+2026-02-20,East,Mid-Market,Services,Implementation,Onboarding Package,C013,Metro Apparel,4200,1428,1,0.04
+2026-02-21,North,Enterprise,Software,Analytics,Insight Suite,C014,Nova Telecom,11200,3024,3,0.05
+2026-02-23,South,SMB,Office Supplies,Paper,Premium Paper Set,C015,Oak Bistro,740,163,9,0.02
+2026-02-24,West,Enterprise,Hardware,Server,Edge Server Node,C016,Pioneer Auto,12600,-756,2,0.36
+2026-02-25,East,SMB,Software,Collaboration,Team Hub,C017,Quartz Agency,2300,483,3,0.12
+2026-02-26,North,Mid-Market,Services,Support,Priority Support,C018,Riverfront Pharma,4500,1620,1,0.03
+2026-02-27,South,Enterprise,Hardware,Laptop,ThinkPro Laptop,C019,Summit Robotics,7600,608,4,0.20
+2026-02-28,West,SMB,Office Supplies,Binders,Binder Kit,C020,Tango Fitness,680,75,10,0.12
+2026-03-02,East,Enterprise,Software,CRM,CRM Pro Annual,C001,Alpha Manufacturing,10100,2727,3,0.06
+2026-03-03,North,SMB,Hardware,Laptop,ThinkPro Laptop,C002,Blue River Retail,5600,336,3,0.22
+2026-03-05,South,Mid-Market,Services,Implementation,Onboarding Package,C003,Cedar Health,4400,1540,1,0.03
+2026-03-06,West,Enterprise,Software,Analytics,Insight Suite,C004,Delta Logistics,9100,2366,2,0.08
+2026-03-07,East,SMB,Office Supplies,Paper,Premium Paper Set,C005,Echo Studio,1020,224,11,0.02
+2026-03-09,North,Enterprise,Hardware,Server,Edge Server Node,C006,Fusion Energy,14200,1420,2,0.20
+2026-03-10,South,SMB,Software,Collaboration,Team Hub,C007,Green Foods,3000,690,5,0.08
+2026-03-12,West,Mid-Market,Services,Support,Priority Support,C008,Horizon Media,4600,1656,1,0.03
+2026-03-14,East,Enterprise,Hardware,Printer,Office Printer Fleet,C009,IronWorks Group,7200,-504,5,0.32
+2026-03-15,North,SMB,Office Supplies,Storage,Storage Box,C010,Juniper School,990,139,10,0.05
+2026-03-16,South,Enterprise,Software,CRM,CRM Pro Annual,C011,Keystone Finance,10300,2781,2,0.06
+2026-03-18,West,SMB,Hardware,Tablet,Field Tablet,C012,Lumen Services,3600,-180,6,0.34
+2026-03-19,East,Mid-Market,Services,Training,Admin Training,C013,Metro Apparel,3400,1190,1,0.00
+2026-03-21,North,Enterprise,Software,Analytics,Insight Suite,C014,Nova Telecom,12100,3267,3,0.05
+2026-03-22,South,SMB,Office Supplies,Paper,Premium Paper Set,C015,Oak Bistro,820,189,9,0.01
+2026-03-24,West,Enterprise,Hardware,Server,Edge Server Node,C016,Pioneer Auto,13600,-816,2,0.38
+2026-03-25,East,SMB,Software,Collaboration,Team Hub,C017,Quartz Agency,2600,572,4,0.10
+2026-03-27,North,Mid-Market,Services,Implementation,Onboarding Package,C018,Riverfront Pharma,5000,1750,1,0.03
+2026-03-28,South,Enterprise,Hardware,Laptop,ThinkPro Laptop,C019,Summit Robotics,7900,632,4,0.20
+2026-03-30,West,SMB,Office Supplies,Binders,Binder Kit,C020,Tango Fitness,710,78,11,0.12
+2026-04-01,East,Enterprise,Software,Analytics,Insight Suite,C001,Alpha Manufacturing,11200,3136,3,0.05
+2026-04-03,North,SMB,Services,Support,Priority Support,C002,Blue River Retail,2900,986,1,0.04
+2026-04-04,South,Mid-Market,Hardware,Printer,Office Printer Fleet,C003,Cedar Health,5600,-392,4,0.31
+2026-04-06,West,Enterprise,Software,CRM,CRM Pro Annual,C004,Delta Logistics,9400,2538,2,0.06
+2026-04-07,East,SMB,Office Supplies,Storage,Storage Box,C005,Echo Studio,1080,151,11,0.05
+2026-04-09,North,Enterprise,Hardware,Server,Edge Server Node,C006,Fusion Energy,14800,1776,2,0.18
+2026-04-11,South,SMB,Software,Collaboration,Team Hub,C007,Green Foods,3300,792,5,0.06
+2026-04-12,West,Mid-Market,Services,Training,Admin Training,C008,Horizon Media,3800,1368,1,0.00
+2026-04-14,East,Enterprise,Hardware,Laptop,ThinkPro Laptop,C009,IronWorks Group,7600,228,4,0.26
+2026-04-15,North,SMB,Office Supplies,Paper,Premium Paper Set,C010,Juniper School,1040,229,12,0.02
+2026-04-16,South,Enterprise,Software,CRM,CRM Pro Annual,C011,Keystone Finance,11100,3108,2,0.05
+2026-04-18,West,SMB,Hardware,Tablet,Field Tablet,C012,Lumen Services,3900,-234,6,0.35
+2026-04-19,East,Mid-Market,Services,Implementation,Onboarding Package,C013,Metro Apparel,5200,1872,1,0.02
+2026-04-21,North,Enterprise,Software,Analytics,Insight Suite,C014,Nova Telecom,13000,3640,3,0.04
+2026-04-22,South,SMB,Office Supplies,Binders,Binder Kit,C015,Oak Bistro,900,108,12,0.10
+2026-04-24,West,Enterprise,Hardware,Server,Edge Server Node,C016,Pioneer Auto,14400,-1008,2,0.40
+2026-04-25,East,SMB,Software,Collaboration,Team Hub,C017,Quartz Agency,2800,644,4,0.08
+2026-04-26,North,Mid-Market,Services,Support,Priority Support,C018,Riverfront Pharma,5200,1872,1,0.03
+2026-04-28,South,Enterprise,Hardware,Laptop,ThinkPro Laptop,C019,Summit Robotics,8400,672,4,0.20
+2026-04-29,West,SMB,Office Supplies,Storage,Storage Box,C020,Tango Fitness,760,91,9,0.09
+2026-05-02,East,Enterprise,Software,CRM,CRM Pro Annual,C001,Alpha Manufacturing,11800,3304,3,0.05
+2026-05-03,North,SMB,Hardware,Laptop,ThinkPro Laptop,C002,Blue River Retail,5900,295,3,0.25
+2026-05-04,South,Mid-Market,Services,Implementation,Onboarding Package,C003,Cedar Health,5400,1998,1,0.02
+2026-05-06,West,Enterprise,Software,Analytics,Insight Suite,C004,Delta Logistics,10200,2856,2,0.05
+2026-05-07,East,SMB,Office Supplies,Paper,Premium Paper Set,C005,Echo Studio,1120,258,12,0.01
+2026-05-08,North,Enterprise,Hardware,Server,Edge Server Node,C006,Fusion Energy,15400,1848,2,0.18
+2026-05-10,South,SMB,Software,Collaboration,Team Hub,C007,Green Foods,3600,900,5,0.05
+2026-05-12,West,Mid-Market,Services,Support,Priority Support,C008,Horizon Media,5100,1887,1,0.02
+2026-05-14,East,Enterprise,Hardware,Printer,Office Printer Fleet,C009,IronWorks Group,8000,-640,5,0.35
+2026-05-15,North,SMB,Office Supplies,Binders,Binder Kit,C010,Juniper School,1120,134,14,0.10
+2026-05-16,South,Enterprise,Software,CRM,CRM Pro Annual,C011,Keystone Finance,11900,3451,2,0.04
+2026-05-18,West,SMB,Hardware,Tablet,Field Tablet,C012,Lumen Services,4200,-336,6,0.38
+2026-05-19,East,Mid-Market,Services,Training,Admin Training,C013,Metro Apparel,3900,1443,1,0.00
+2026-05-21,North,Enterprise,Software,Analytics,Insight Suite,C014,Nova Telecom,13900,4031,3,0.03
+2026-05-22,South,SMB,Office Supplies,Storage,Storage Box,C015,Oak Bistro,980,147,10,0.06
+2026-05-24,West,Enterprise,Hardware,Server,Edge Server Node,C016,Pioneer Auto,15100,-1208,2,0.42
+2026-05-25,East,SMB,Software,Collaboration,Team Hub,C017,Quartz Agency,3100,744,4,0.06
+2026-05-26,North,Mid-Market,Services,Implementation,Onboarding Package,C018,Riverfront Pharma,5600,2072,1,0.02
+2026-05-28,South,Enterprise,Hardware,Laptop,ThinkPro Laptop,C019,Summit Robotics,8900,712,4,0.20
+2026-05-30,West,SMB,Office Supplies,Paper,Premium Paper Set,C020,Tango Fitness,810,186,9,0.01
